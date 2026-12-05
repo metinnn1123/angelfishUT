@@ -1,0 +1,15 @@
+{
+    "name": "angelfishut.metin",
+    "title": "AngelfishUT",
+    "description": "Angelfish web browser, Ubuntu Touch port",
+    "framework": "@CLICK_FRAMEWORK@",
+    "architecture": "@CLICK_ARCH@",
+    "version": "27.03.70",
+    "maintainer": "metin <metin@gmail.com>",
+    "hooks": {
+        "angelfish": {
+            "apparmor": "angelfish.apparmor",
+            "desktop": "angelfish.desktop"
+        }
+    }
+}

@@ -1,0 +1,31 @@
+{
+    "policy_groups": [
+        "networking",
+        "webview",
+        "audio",
+        "video",
+        "camera",
+        "microphone",
+        "location",
+        "keep-display-on",
+        "content_exchange",
+        "content_exchange_source"
+    ],
+    "read_path": [
+        "@{HOME}/Documents",
+        "@{HOME}/Documents/**",
+        "@{HOME}/Downloads",
+        "@{HOME}/Downloads/**",
+        "@{HOME}/Music",
+        "@{HOME}/Music/**",
+        "@{HOME}/Pictures",
+        "@{HOME}/Pictures/**",
+        "@{HOME}/Videos",
+        "@{HOME}/Videos/**"
+    ],
+    "write_path": [
+        "@{HOME}/Downloads",
+        "@{HOME}/Downloads/**"
+    ],
+    "policy_version": "@APPARMOR_POLICY@"
+}

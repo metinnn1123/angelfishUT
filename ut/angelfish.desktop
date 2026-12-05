@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=AngelfishUT
+Comment=Angelfish web browser, Ubuntu Touch port
+Exec=./launcher.sh %u
+Icon=org.kde.angelfish.svg
+Terminal=false
+Type=Application
+X-Lomiri-Touch=true
+MimeType=text/html;x-scheme-handler/http;x-scheme-handler/https;
